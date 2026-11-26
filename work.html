@@ -281,6 +281,8 @@
 
     .paper-links a { background: var(--paper); box-shadow: 2px 2px 0 var(--ink); transition: transform 90ms ease, box-shadow 90ms ease, background 90ms ease, color 90ms ease; }
 
+    .paper-links [aria-disabled="true"] { box-shadow: 2px 2px 0 var(--ink); }
+
     .paper-links a:hover, .paper-links a:focus-visible {
       background: var(--red);
       color: var(--paper);
@@ -447,6 +449,17 @@
           <div class="year-group">
             <div class="meta">2026</div>
             <div>
+              <div class="paper">
+                <img class="paper-thumb" src="/images/research/lrss-shamir.webp" alt="Comparison of guaranteed parties for low-randomness Shamir secret sharing constructions" loading="lazy" />
+                <div>
+                  <div class="paper-title">Low-Randomness Constructions for Physical Probing Resilient Shamir Secret Sharing
+                    <span class="paper-links">
+                    <span aria-disabled="true" title="Preprint coming soon">Preprint</span>
+                    </span>
+                  </div>
+                  <div class="paper-authors"><b>Sarthak Munshi</b>, TBA</div>
+                </div>
+              </div>
               <div class="paper">
                 <img class="paper-thumb" src="/images/research/superred.webp" alt="SuperRed threat model: scope, feedback, attacker model, budget" loading="lazy" />
                 <div>
