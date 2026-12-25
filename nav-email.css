@@ -1,0 +1,46 @@
+/* Email tab: address tooltip on hover or focus, confirmation after copying. */
+.nav-links .copy-email { position: relative; }
+
+.nav-links .copy-email::after {
+  content: attr(data-tip);
+  position: absolute;
+  top: 50%;
+  left: calc(100% + 14px);
+  transform: translateY(-50%);
+  z-index: 10;
+  padding: 5px 10px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 1.5;
+  text-transform: none;
+  white-space: nowrap;
+  pointer-events: none;
+  display: none;
+}
+
+.nav-links .copy-email:focus-visible::after,
+.nav-links .copy-email.copied::after { display: block; }
+
+@media (hover: hover) {
+  .nav-links .copy-email:hover::after { display: block; }
+}
+
+/* Narrow screens: sit below the tab so the address stays on screen. */
+@media (max-width: 620px) {
+  .nav-links .copy-email::after {
+    top: calc(100% + 11px);
+    left: -3px;
+    transform: none;
+  }
+}
+
+.copy-email-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

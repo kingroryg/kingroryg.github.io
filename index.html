@@ -385,6 +385,7 @@
       footer { padding: 18px 16px; justify-content: flex-start; }
     }
   </style>
+  <link rel="stylesheet" href="/nav-email.css" />
 </head>
 <body>
   <div class="frame">
@@ -398,7 +399,7 @@
       <a href="/" aria-current="page">Home</a>
       <!-- <a href="/work.html">Work</a> -->
       <!-- <a href="/media.html">Media</a> -->
-      <a href="mailto:sarthakm@pm.me">Email</a>
+      <a class="copy-email" href="mailto:sarthakm@pm.me" data-tip="sarthakm@pm.me">Email</a>
     </nav>
 
     <header class="intro">
@@ -486,5 +487,6 @@
 
     <div class="stripe" role="presentation"></div>
   </div>
+  <script src="/nav-email.js"></script>
 </body>
 </html>
